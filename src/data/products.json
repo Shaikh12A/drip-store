@@ -1,0 +1,162 @@
+[
+  {
+    "id": "001",
+    "name": "Void Runner Jacket",
+    "price": 4999,
+    "originalPrice": 6499,
+    "category": "streetwear",
+    "isNew": true,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Technical shell construction meets raw street energy. The Void Runner Jacket blurs the line between utility and art.",
+    "details": [
+      "100% Recycled Nylon Shell",
+      "Micro-fleece interior lining",
+      "Waterproof YKK zippers"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/3150214/3150214-uhd_2560_1440_25fps.mp4",
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#1a1a2e",
+    "accentColor": "#39ff6a"
+  },
+  {
+    "id": "002",
+    "name": "Neon Drift Hoodie",
+    "price": 3499,
+    "originalPrice": null,
+    "category": "streetwear",
+    "isNew": true,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "description": "Oversized hoodie built for the streets that never sleep.",
+    "details": [
+      "400 GSM French Terry",
+      "Oversized silhouette",
+      "Garment-dyed finish"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/7579793/7579793-hd_1920_1080_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#0d0d24",
+    "accentColor": "#b347ff"
+  },
+  {
+    "id": "003",
+    "name": "Carbon Cargo Pants",
+    "price": 3999,
+    "originalPrice": 5200,
+    "category": "men",
+    "isNew": false,
+    "inStock": true,
+    "sizes": ["28", "30", "32", "34", "36"],
+    "description": "Tactical-inspired cargos with luxury streetwear styling.",
+    "details": [
+      "Ripstop nylon blend",
+      "Adjustable hem tabs",
+      "Tapered fit"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/4812205/4812205-hd_1280_720_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#111118",
+    "accentColor": "#00e5ff"
+  },
+  {
+    "id": "004",
+    "name": "Phantom Slip Dress",
+    "price": 2999,
+    "originalPrice": null,
+    "category": "women",
+    "isNew": true,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L"],
+    "description": "Elegant satin slip dress designed for after-dark fashion.",
+    "details": [
+      "100% Recycled Satin",
+      "Bias cut construction",
+      "Adjustable straps"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/8693601/8693601-hd_1920_1080_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#1a0a2e",
+    "accentColor": "#ff2d78"
+  },
+  {
+    "id": "005",
+    "name": "Glitch Oversized Tee",
+    "price": 1799,
+    "originalPrice": 2200,
+    "category": "streetwear",
+    "isNew": false,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Heavyweight oversized tee with distorted graphics.",
+    "details": [
+      "280 GSM Heavyweight Cotton",
+      "Drop shoulder fit",
+      "Garment washed"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/7693208/7693208-hd_1080_1920_25fps.mp4",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#0a1a0a",
+    "accentColor": "#39ff6a"
+  },
+  {
+    "id": "006",
+    "name": "Chrome Moto Jacket",
+    "price": 7999,
+    "originalPrice": 9500,
+    "category": "men",
+    "isNew": true,
+    "inStock": true,
+    "sizes": ["S", "M", "L", "XL"],
+    "description": "Cyberpunk-inspired moto jacket with chrome detailing.",
+    "details": [
+      "Premium vegan leather",
+      "Chrome hardware",
+      "Quilted panel details"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/6963944/6963944-hd_1920_1080_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#0d1017",
+    "accentColor": "#00e5ff"
+  },
+  {
+    "id": "007",
+    "name": "Static Crop Blazer",
+    "price": 5499,
+    "originalPrice": null,
+    "category": "women",
+    "isNew": true,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "description": "Modern cropped blazer with deconstructed tailoring.",
+    "details": [
+      "Textured crepe fabric",
+      "Contrast lining",
+      "Raw-edge detailing"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/7691089/7691089-hd_1920_1080_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#1a0f0f",
+    "accentColor": "#ff2d78"
+  },
+  {
+    "id": "008",
+    "name": "Signal Track Pants",
+    "price": 2799,
+    "originalPrice": 3400,
+    "category": "men",
+    "isNew": false,
+    "inStock": true,
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Ultra-comfortable track pants with futuristic edge.",
+    "details": [
+      "Moisture-wicking fabric",
+      "Mesh side panels",
+      "Tapered fit"
+    ],
+    "videoURL": "https://videos.pexels.com/video-files/4321027/4321027-hd_1920_1080_30fps.mp4",
+    "image": "https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=1200&auto=format&fit=crop",
+    "thumbnailColor": "#0a0a1a",
+    "accentColor": "#b347ff"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "men": "Men",
+    "women": "Women",
+    "streetwear": "Streetwear",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "newDrop": "New Drop"
+  },
+  "hero": {
+    "tagline": "WEAR THE FUTURE",
+    "sub": "Cinematic streetwear. Crafted for culture.",
+    "cta": "Shop Now",
+    "scroll": "Scroll to explore"
+  },
+  "home": {
+    "featured": "FEATURED DROPS",
+    "featuredSub": "Limited edition. High culture.",
+    "categories": "SHOP BY VIBE",
+    "trending": "TRENDING NOW",
+    "trendingSub": "What the streets are wearing",
+    "viewAll": "View All",
+    "newDrop": "New Drop 🔥",
+    "limitedDrop": "Limited Drop"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added ✓",
+    "addToWishlist": "Wishlist",
+    "size": "Select Size",
+    "description": "Description",
+    "details": "Details",
+    "related": "You Might Also Like",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "free_shipping": "Free Shipping",
+    "returns": "30-Day Returns"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyDesc": "Add some fire pieces to get started.",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "continueShopping": "Continue Shopping",
+    "items": "items",
+    "item": "item"
+  },
+  "filters": {
+    "title": "Filter",
+    "all": "All",
+    "men": "Men",
+    "women": "Women",
+    "streetwear": "Streetwear",
+    "sortBy": "Sort By",
+    "newest": "Newest",
+    "priceLow": "Price: Low to High",
+    "priceHigh": "Price: High to Low",
+    "search": "Search drops..."
+  },
+  "footer": {
+    "brand": "DRIP",
+    "tagline": "Where culture meets craft.",
+    "rights": "All rights reserved.",
+    "made": "Made with 🔥 for the culture"
+  }
+}
